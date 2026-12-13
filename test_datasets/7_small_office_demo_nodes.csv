@@ -1,0 +1,23 @@
+name,type,cvss
+Internet,Cloud,0.0
+Edge-Router,Router,0.0
+Firewall,Firewall,5.3
+Core-Switch,Switch,0.0
+DMZ-Switch,Switch,0.0
+Web-Server,Web Server,9.8
+Mail-Server,Mail Server,9.8
+Server-Switch,Switch,0.0
+ERP-Server,Server,8.1
+Finance-DB,Database,0.0
+AD-DC,Domain Controller,10.0
+Backup-Server,Backup,0.0
+Staff-Switch,Switch,0.0
+Admin-PC1,Admin,0.0
+Admin-PC2,Admin,7.8
+PC-1,PC,0.0
+PC-2,PC,8.8
+PC-3,PC,0.0
+PC-4,PC,0.0
+Guest-WiFi-AP,Access Point,7.5
+Phone-1,PC,0.0
+Printer-1,Printer,0.0

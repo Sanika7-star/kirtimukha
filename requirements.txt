@@ -1,0 +1,9 @@
+numpy
+pandas
+scipy
+scikit-learn
+networkx
+matplotlib
+torch
+streamlit>=1.50
+plotly
